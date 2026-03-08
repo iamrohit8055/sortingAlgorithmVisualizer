@@ -1,0 +1,57 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}
+
+h1{
+    margin-top:20px;
+    font-size:32px;
+}
+
+.controls{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    background:#6366f1;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+button:hover{
+    background:#4f46e5;
+    transform:scale(1.05);
+}
+
+#array{
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    height:450px;
+    margin-top:40px;
+    padding:20px;
+}
+
+.bar{
+    width:20px;
+    margin:2px;
+    background:linear-gradient(180deg,#38bdf8,#6366f1);
+    border-radius:3px;
+    transition:height 0.2s ease, background 0.2s ease;
+}
+
+#bubbleSortButton{
+    margin-top: 50px;
+}
